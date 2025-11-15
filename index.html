@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Weather App — ASMR Recreation</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="app">
+<div class="card">
+<header class="card-header">
+<h1 class="title">Weather</h1>
+<div class="search">
+<input id="cityInput" type="text" placeholder="Enter city name" aria-label="City name" />
+<button id="searchBtn" aria-label="Search">Search</button>
+</div>
+</header>
+
+
+<section id="weatherPanel" class="weather-panel hidden">
+<div class="location">
+<h2 id="cityName">City</h2>
+<p id="weatherDesc">Description</p>
+</div>
+
+
+<div class="main-row">
+<div class="temp">
+<div id="temp">--°C</div>
+<div id="feelsLike" class="small">Feels like --°C</div>
+</div>
+<div class="icon-wrap">
+<img id="weatherIcon" src="" alt="weather icon" />
+</div>
+</div>
+
+
+<div class="extras">
+<div>Humidity: <span id="humidity">--%</span></div>
+<div>Wind: <span id="wind">-- m/s</span></div>
+</div>
+</section>
+
+
+<footer class="card-footer">
+<button id="geoBtn">Use My Location</button>
+<!--<small class="note">Replace <code>YOUR_API_KEY</code> in <code>script.js</code></small>-->
+</footer>
+</div>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
